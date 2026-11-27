@@ -1,0 +1,46 @@
+### 1. Ingresar un equipo
+POST http://localhost:8080/teams
+Content-Type: application/json
+
+{
+  "name": "Los Tigres"
+}
+
+### 2. Consultar todos
+GET http://localhost:8080/teams
+
+### 3. Consultar uno
+GET http://localhost:8080/teams/1
+
+### 4. Actualizar
+PUT http://localhost:8080/teams/1
+Content-Type: application/json
+
+{
+  "name": "Los Tigres FC"
+}
+
+### 5. Borrar
+DELETE http://localhost:8080/teams/1
+
+### 6. Cerrar inscripciones y generar el calendario
+POST http://localhost:8080/matches/close-registration
+Content-Type: application/json
+
+{
+  "date": "2027-02-14"
+}
+
+### 7. Ver el calendario
+GET http://localhost:8080/matches
+
+### 8. Ingresar como administrador
+POST http://localhost:8080/login
+Content-Type: application/json
+
+{
+  "password": "fsiete"
+}
+
+### 9. Cerrar sesión
+POST http://localhost:8080/logout
